@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz & Joke App</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <h1>MINI QUIZ</h1>
+
+        <div class="section quiz-section">
+    
+
+    <div class="question-block">
+        <p>1. Which language styles webpage?</p>
+        <div class="answer-buttons">
+            <button onclick="checkAnswer('q1', 'HTML')">HTML</button>
+            <button onclick="checkAnswer('q1', 'Java')">Java</button>
+            <button onclick="checkAnswer('q1', 'CSS')">CSS</button>
+        </div>
+        <p id="result-q1"></p>
+    </div>
+
+    <hr>
+
+    <div class="question-block">
+        <p>2. Which language used for scripting?</p>
+        <div class="answer-buttons">
+            <button onclick="checkAnswer('q2', 'HTML')">HTML</button>
+            <button onclick="checkAnswer('q2', 'JavaScript')">JavaScript</button>
+            <button onclick="checkAnswer('q2', 'SQL')">SQL</button>
+        </div>
+        <p id="result-q2"></p>
+    </div>
+
+    
+
+</div>
+
+        <hr>
+
+        <div class="section joke-section">
+            <h2>JOKE</h2>
+            <p>Click the button to get a random joke!</p>
+            <button onclick="getJoke()" class="action-btn">Get a Joke</button>
+            
+            <div id="joke-display">
+                </div>
+        </div>
+    </div>
+
+    <script src="web.js"></script>
+</body>
+</html>
